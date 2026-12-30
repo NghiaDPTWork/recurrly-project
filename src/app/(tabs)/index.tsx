@@ -27,17 +27,30 @@ export default function Index() {
         </Text>
         <Link
           href={"/onboarding"}
-          className="mt-4 rounded bg-black text-white p-4"
+          className="rounded bg-black text-white px-4 py-3"
         >
-          {" "}
           Go to onboarding
         </Link>
         <Link
           href={"/(auth)/sign-in"}
-          className="mt-4 rounded bg-black text-white p-4"
+          className="rounded bg-black text-white px-4 py-3"
         >
-          {" "}
           Go to sign-in
+        </Link>
+        <Link
+          href="/subscriptions/spotify"
+          className="rounded bg-black text-white px-4 py-3"
+        >
+          Spotify Subscription
+        </Link>
+        <Link
+          href={{
+            pathname: "/subscriptions/[id]",
+            params: { id: "claude" },
+          }}
+          className="rounded bg-black text-white px-4 py-3"
+        >
+          Claude Max Subscription
         </Link>
       </View>
     </View>
